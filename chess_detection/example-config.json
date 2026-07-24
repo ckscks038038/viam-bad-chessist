@@ -1,0 +1,17 @@
+{
+  "name": "chess-detector",
+  "api": "rdk:service:generic",
+  "model": "6d6c7293-bc67-43e4-9c8b-31c76aac27d3:chess-detection:detector",
+  "attributes": {
+    "piece-finder": "piece-finder",
+    "motion": "builtin",
+    "camera": "camera",
+    "arm": "arm-1"
+  },
+  "depends_on": [
+    "piece-finder",
+    "builtin",
+    "camera",
+    "arm-1"
+  ]
+}

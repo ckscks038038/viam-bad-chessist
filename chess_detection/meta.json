@@ -1,0 +1,15 @@
+{
+  "$schema": "https://dl.viam.dev/module.schema.json",
+  "module_id": "6d6c7293-bc67-43e4-9c8b-31c76aac27d3:chess-detection",
+  "visibility": "private",
+  "description": "Returns chessboard position relative to an arm and current piece count.",
+  "models": [
+    {
+      "api": "rdk:service:generic",
+      "model": "6d6c7293-bc67-43e4-9c8b-31c76aac27d3:chess-detection:detector",
+      "short_description": "Aggregates viam-chess perception into a minimal environment scan."
+    }
+  ],
+  "entrypoint": "run.sh",
+  "markdown_link": "README.md"
+}
